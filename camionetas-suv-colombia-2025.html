@@ -1,0 +1,1427 @@
+<!-- JUANAUTOS — Camionetas SUV Colombia 2025 | NouvelR Typography | .ja- prefix -->
+<style>
+@font-face {
+  font-family: 'NouvelR';
+  src: url('https://www.renault.juanautos.com.co/wp-content/uploads/2024/12/NouvelRRegular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── VARIABLES ── */
+:root {
+  --ja-yellow: #EFDF00;
+  --ja-black: #000000;
+  --ja-dark: #1A1A1A;
+  --ja-gray: #4A4A4A;
+  --ja-light: #F5F5F5;
+  --ja-white: #FFFFFF;
+  --ja-whatsapp: #25D366;
+  --ja-font: 'NouvelR', 'Segoe UI', Arial, sans-serif;
+  --ja-radius: 4px;
+  --ja-transition: 0.3s ease;
+}
+
+/* ── RESET & BASE ── */
+.ja-article * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.ja-article {
+  font-family: var(--ja-font);
+  color: var(--ja-dark);
+  background: var(--ja-white);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+.ja-article img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.ja-article a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ── FADE-IN ANIMATION ── */
+.ja-fade {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.ja-fade.ja-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.ja-fade-delay-1 { transition-delay: 0.1s; }
+.ja-fade-delay-2 { transition-delay: 0.2s; }
+.ja-fade-delay-3 { transition-delay: 0.3s; }
+.ja-fade-delay-4 { transition-delay: 0.4s; }
+
+/* ── CONTAINERS ── */
+.ja-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.ja-section {
+  padding: 72px 0;
+}
+
+/* ══════════════════════════════════════════
+   1. HERO
+══════════════════════════════════════════ */
+.ja-hero {
+  background: var(--ja-black);
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.ja-hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(ellipse at 70% 50%, #1a1a00 0%, #000 60%);
+  pointer-events: none;
+}
+
+.ja-hero-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 72px 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.ja-hero-eyebrow {
+  display: inline-block;
+  background: var(--ja-yellow);
+  color: var(--ja-black);
+  font-family: var(--ja-font);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 2px;
+  margin-bottom: 20px;
+}
+
+.ja-hero h1 {
+  font-family: var(--ja-font);
+  font-size: clamp(32px, 4.5vw, 52px);
+  font-weight: 700;
+  color: var(--ja-white);
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.ja-hero h1 span {
+  color: var(--ja-yellow);
+}
+
+.ja-hero-subtitle {
+  font-size: 17px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.65;
+  margin-bottom: 32px;
+  max-width: 480px;
+}
+
+.ja-btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--ja-whatsapp);
+  color: var(--ja-white);
+  font-family: var(--ja-font);
+  font-size: 15px;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: var(--ja-radius);
+  border: none;
+  cursor: pointer;
+  transition: background var(--ja-transition), transform var(--ja-transition);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.ja-btn-whatsapp:hover {
+  background: #1da851;
+  transform: translateY(-2px);
+}
+.ja-btn-whatsapp svg {
+  width: 20px;
+  height: 20px;
+  fill: white;
+  flex-shrink: 0;
+}
+
+.ja-hero-image-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+}
+
+.ja-hero-placeholder {
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 16/9;
+  border: 2px dashed rgba(239,223,0,0.4);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: rgba(239,223,0,0.6);
+  font-family: var(--ja-font);
+  font-size: 13px;
+  text-align: center;
+  gap: 10px;
+  padding: 24px;
+}
+.ja-hero-placeholder svg {
+  width: 40px;
+  height: 40px;
+  opacity: 0.5;
+}
+
+/* ══════════════════════════════════════════
+   2. ¿POR QUÉ ES IDEAL?
+══════════════════════════════════════════ */
+.ja-why {
+  background: var(--ja-white);
+  padding: 80px 0;
+}
+
+.ja-section-label {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--ja-yellow);
+  background: var(--ja-black);
+  padding: 5px 12px;
+  border-radius: 2px;
+  margin-bottom: 16px;
+}
+
+.ja-section-title {
+  font-family: var(--ja-font);
+  font-size: clamp(26px, 3.5vw, 40px);
+  font-weight: 700;
+  color: var(--ja-black);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.ja-section-title span {
+  color: var(--ja-yellow);
+  background: var(--ja-black);
+  padding: 0 6px;
+}
+
+.ja-intro-text {
+  font-size: 16px;
+  color: var(--ja-gray);
+  max-width: 740px;
+  margin-bottom: 16px;
+  line-height: 1.7;
+}
+
+.ja-cards-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 40px 0;
+}
+
+.ja-data-card {
+  background: var(--ja-light);
+  border-left: 4px solid var(--ja-yellow);
+  padding: 28px 24px;
+  border-radius: var(--ja-radius);
+}
+
+.ja-data-card .ja-number {
+  font-family: var(--ja-font);
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--ja-black);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.ja-data-card .ja-label {
+  font-size: 14px;
+  color: var(--ja-gray);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.ja-data-card .ja-desc {
+  font-size: 14px;
+  color: var(--ja-gray);
+  margin-top: 10px;
+  line-height: 1.55;
+}
+
+.ja-alert {
+  background: var(--ja-yellow);
+  color: var(--ja-black);
+  padding: 18px 24px;
+  border-radius: var(--ja-radius);
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.ja-alert svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+/* ══════════════════════════════════════════
+   3a. TECNOLOGÍA
+══════════════════════════════════════════ */
+.ja-tech {
+  background: var(--ja-dark);
+  padding: 80px 0;
+}
+
+.ja-tech .ja-section-title {
+  color: var(--ja-white);
+}
+
+.ja-tech .ja-intro-text {
+  color: rgba(255,255,255,0.65);
+}
+
+.ja-icon-boxes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.ja-icon-box {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(239,223,0,0.2);
+  border-top: 3px solid var(--ja-yellow);
+  padding: 32px 24px;
+  border-radius: var(--ja-radius);
+  transition: transform var(--ja-transition), border-color var(--ja-transition);
+  text-align: center;
+}
+
+.ja-icon-box:hover {
+  transform: translateY(-4px);
+  border-top-color: var(--ja-yellow);
+  border-color: rgba(239,223,0,0.5);
+}
+
+.ja-icon-box .ja-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--ja-yellow);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ja-icon-box .ja-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: var(--ja-black);
+}
+
+.ja-icon-box h3 {
+  font-family: var(--ja-font);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ja-white);
+  margin-bottom: 12px;
+}
+
+.ja-icon-box p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.65;
+}
+
+/* ══════════════════════════════════════════
+   4. TABLA DE RAZONES
+══════════════════════════════════════════ */
+.ja-reasons {
+  background: var(--ja-light);
+  padding: 80px 0;
+}
+
+.ja-table-wrap {
+  overflow-x: auto;
+  margin-top: 40px;
+  border-radius: var(--ja-radius);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+
+.ja-reasons-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--ja-font);
+  font-size: 15px;
+  background: white;
+}
+
+.ja-reasons-table thead {
+  background: var(--ja-black);
+  color: var(--ja-white);
+}
+
+.ja-reasons-table thead th {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.ja-reasons-table thead th:first-child {
+  width: 40px;
+  color: var(--ja-yellow);
+}
+
+.ja-reasons-table tbody tr {
+  border-bottom: 1px solid #EBEBEB;
+  transition: background var(--ja-transition);
+}
+
+.ja-reasons-table tbody tr:hover {
+  background: #FAFAE8;
+}
+
+.ja-reasons-table tbody td {
+  padding: 16px 20px;
+  vertical-align: top;
+}
+
+.ja-reasons-table .ja-num-col {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ja-yellow);
+  background: var(--ja-black);
+  text-align: center;
+  width: 48px;
+}
+
+.ja-reasons-table .ja-reason-col {
+  font-weight: 700;
+  color: var(--ja-black);
+  width: 38%;
+}
+
+.ja-reasons-table .ja-why-col {
+  color: var(--ja-gray);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+/* ══════════════════════════════════════════
+   5. CARACTERÍSTICAS PRINCIPALES
+══════════════════════════════════════════ */
+.ja-features {
+  background: var(--ja-white);
+  padding: 80px 0;
+}
+
+.ja-fullwidth-img {
+  width: 100%;
+  margin: 40px 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.ja-img-placeholder {
+  width: 100%;
+  background: var(--ja-light);
+  border: 2px dashed #ccc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  font-family: var(--ja-font);
+  font-size: 14px;
+  gap: 10px;
+  border-radius: 8px;
+  padding: 60px 20px;
+}
+
+.ja-img-placeholder svg {
+  width: 36px;
+  height: 36px;
+  opacity: 0.4;
+}
+
+.ja-detail-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.ja-detail-card {
+  background: var(--ja-black);
+  color: var(--ja-white);
+  padding: 28px 24px;
+  border-radius: var(--ja-radius);
+  position: relative;
+  overflow: hidden;
+}
+
+.ja-detail-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 60px; height: 3px;
+  background: var(--ja-yellow);
+}
+
+.ja-detail-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ja-yellow);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.ja-detail-card p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.6;
+}
+
+/* ══════════════════════════════════════════
+   6. PASOS NUMERADOS
+══════════════════════════════════════════ */
+.ja-steps {
+  background: var(--ja-yellow);
+  padding: 80px 0;
+}
+
+.ja-steps .ja-section-title {
+  color: var(--ja-black);
+}
+
+.ja-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.ja-step-box {
+  background: var(--ja-black);
+  color: var(--ja-white);
+  padding: 36px 28px;
+  border-radius: var(--ja-radius);
+  position: relative;
+}
+
+.ja-step-num {
+  font-family: var(--ja-font);
+  font-size: 64px;
+  font-weight: 700;
+  color: rgba(239,223,0,0.15);
+  line-height: 1;
+  margin-bottom: -12px;
+  display: block;
+}
+
+.ja-step-box h3 {
+  font-family: var(--ja-font);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ja-yellow);
+  margin-bottom: 12px;
+  margin-top: 16px;
+}
+
+.ja-step-box p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.65;
+}
+
+/* ══════════════════════════════════════════
+   7. COMPARATIVA VS COMPETENCIA
+══════════════════════════════════════════ */
+.ja-compare {
+  background: var(--ja-dark);
+  padding: 80px 0;
+}
+
+.ja-compare .ja-section-title {
+  color: var(--ja-white);
+}
+
+.ja-compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin: 48px 0;
+}
+
+.ja-compare-col {
+  padding: 32px 28px;
+  border-radius: var(--ja-radius);
+}
+
+.ja-compare-col.ja-col-bad {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.ja-compare-col.ja-col-good {
+  background: rgba(239,223,0,0.08);
+  border: 2px solid var(--ja-yellow);
+}
+
+.ja-compare-col h3 {
+  font-family: var(--ja-font);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.ja-col-bad h3 { color: rgba(255,255,255,0.4); }
+.ja-col-good h3 { color: var(--ja-yellow); }
+
+.ja-compare-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.ja-compare-item .ja-ci-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.ja-col-bad .ja-compare-item {
+  color: rgba(255,255,255,0.5);
+}
+
+.ja-col-good .ja-compare-item {
+  color: rgba(255,255,255,0.85);
+  font-weight: 600;
+}
+
+.ja-compare-boxes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 16px;
+}
+
+.ja-compare-box {
+  background: rgba(255,255,255,0.05);
+  border-left: 3px solid var(--ja-yellow);
+  padding: 20px 18px;
+  border-radius: var(--ja-radius);
+}
+
+.ja-compare-box .ja-cb-stat {
+  font-family: var(--ja-font);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--ja-yellow);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.ja-compare-box p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.5;
+}
+
+/* ══════════════════════════════════════════
+   8. SECCIÓN DE AUDIENCIA
+══════════════════════════════════════════ */
+.ja-audience {
+  background: var(--ja-light);
+  padding: 80px 0;
+}
+
+.ja-audience-boxes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+}
+
+.ja-audience-box {
+  background: var(--ja-white);
+  border-radius: var(--ja-radius);
+  padding: 32px 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  border-bottom: 3px solid var(--ja-yellow);
+  transition: transform var(--ja-transition), box-shadow var(--ja-transition);
+}
+
+.ja-audience-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+}
+
+.ja-audience-box .ja-ab-emoji {
+  font-size: 36px;
+  margin-bottom: 16px;
+  display: block;
+  text-align: center;
+}
+
+.ja-audience-box h3 {
+  font-family: var(--ja-font);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ja-black);
+  margin-bottom: 12px;
+}
+
+.ja-audience-box p {
+  font-size: 14px;
+  color: var(--ja-gray);
+  line-height: 1.65;
+}
+
+.ja-audience-box .ja-ab-tag {
+  display: inline-block;
+  margin-top: 16px;
+  background: var(--ja-black);
+  color: var(--ja-yellow);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 2px;
+}
+
+/* ══════════════════════════════════════════
+   9. INFOGRAFÍA
+══════════════════════════════════════════ */
+.ja-infografia {
+  background: var(--ja-white);
+  padding: 80px 0;
+}
+
+/* ══════════════════════════════════════════
+   10. CONCLUSIÓN
+══════════════════════════════════════════ */
+.ja-conclusion {
+  background: var(--ja-light);
+  padding: 80px 0;
+}
+
+.ja-conclusion-block {
+  border-left: 5px solid var(--ja-yellow);
+  padding: 36px 36px 36px 32px;
+  background: var(--ja-white);
+  border-radius: 0 var(--ja-radius) var(--ja-radius) 0;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.ja-conclusion-block h2 {
+  font-family: var(--ja-font);
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 700;
+  color: var(--ja-black);
+  margin-bottom: 16px;
+}
+
+.ja-conclusion-block p {
+  font-size: 16px;
+  color: var(--ja-gray);
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.ja-conclusion-block p:last-of-type {
+  margin-bottom: 28px;
+}
+
+/* ══════════════════════════════════════════
+   11. FAQ
+══════════════════════════════════════════ */
+.ja-faq {
+  background: var(--ja-white);
+  padding: 80px 0;
+}
+
+.ja-faq-list {
+  max-width: 780px;
+  margin: 48px auto 0;
+}
+
+.ja-faq-item {
+  border-bottom: 1px solid #E5E5E5;
+  margin-bottom: 0;
+}
+
+.ja-faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 22px 0;
+  font-family: var(--ja-font);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ja-black);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  transition: color var(--ja-transition);
+}
+
+.ja-faq-question:hover {
+  color: var(--ja-gray);
+}
+
+.ja-faq-question .ja-faq-arrow {
+  width: 24px;
+  height: 24px;
+  background: var(--ja-yellow);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform var(--ja-transition);
+}
+
+.ja-faq-question .ja-faq-arrow svg {
+  width: 12px;
+  height: 12px;
+  fill: var(--ja-black);
+  transition: transform var(--ja-transition);
+}
+
+.ja-faq-item.ja-open .ja-faq-question .ja-faq-arrow svg {
+  transform: rotate(180deg);
+}
+
+.ja-faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+}
+
+.ja-faq-item.ja-open .ja-faq-answer {
+  max-height: 400px;
+}
+
+.ja-faq-answer p {
+  font-size: 15px;
+  color: var(--ja-gray);
+  line-height: 1.7;
+  padding-bottom: 20px;
+}
+
+.ja-faq-cta {
+  background: var(--ja-yellow);
+  padding: 64px 0;
+  text-align: center;
+  margin-top: 64px;
+}
+
+.ja-faq-cta h3 {
+  font-family: var(--ja-font);
+  font-size: clamp(22px, 3vw, 34px);
+  font-weight: 700;
+  color: var(--ja-black);
+  margin-bottom: 10px;
+}
+
+.ja-faq-cta p {
+  font-size: 16px;
+  color: rgba(0,0,0,0.65);
+  margin-bottom: 28px;
+}
+
+/* ── RESPONSIVE 640px ── */
+@media (max-width: 640px) {
+  .ja-hero-inner {
+    grid-template-columns: 1fr;
+    padding: 48px 20px;
+    text-align: center;
+  }
+  .ja-hero-image-wrap { display: none; }
+  .ja-cards-2col { grid-template-columns: 1fr; }
+  .ja-icon-boxes { grid-template-columns: 1fr; }
+  .ja-steps-grid { grid-template-columns: 1fr; }
+  .ja-compare-grid { grid-template-columns: 1fr; }
+  .ja-compare-boxes { grid-template-columns: 1fr; }
+  .ja-audience-boxes { grid-template-columns: 1fr; }
+  .ja-detail-cards { grid-template-columns: 1fr; }
+  .ja-section { padding: 52px 0; }
+  .ja-btn-whatsapp { width: 100%; justify-content: center; }
+  .ja-conclusion-block { padding: 28px 20px 28px 20px; border-left: none; border-top: 5px solid var(--ja-yellow); }
+  .ja-reasons-table .ja-why-col { display: none; }
+}
+</style>
+
+<div class="ja-article">
+
+  <!-- ══════════════════ 1. HERO ══════════════════ -->
+  <section class="ja-hero">
+    <div class="ja-hero-inner">
+      <div class="ja-hero-content">
+        <span class="ja-hero-eyebrow ja-fade">Guía Completa · Actualizado 2025</span>
+        <h1 class="ja-fade ja-fade-delay-1">
+          Camionetas SUV<br>en Colombia:<br>
+          <span>la guía definitiva</span><br>para elegir bien
+        </h1>
+        <p class="ja-hero-subtitle ja-fade ja-fade-delay-2">
+          ¿Elegir mal una SUV puede costarte $4 millones al año sin que te des cuenta. Esta guía existe para que eso no te pase.
+        </p>
+        <a href="https://wa.me/573009121827?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20camionetas%20SUV%20Renault" class="ja-btn-whatsapp ja-fade ja-fade-delay-3" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Agenda tu prueba de manejo
+        </a>
+      </div>
+      <div class="ja-hero-image-wrap ja-fade ja-fade-delay-2">
+        <div class="ja-hero-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span>📸 Imagen del Hero<br><small>Sube la imagen de la gama SUV Renault<br>aquí en WordPress</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 2. ¿POR QUÉ ES IDEAL? ══════════════════ -->
+  <section class="ja-why ja-section">
+    <div class="ja-container">
+      <span class="ja-section-label ja-fade">Por qué una SUV</span>
+      <h2 class="ja-section-title ja-fade">Colombia eligió las SUV.<br><span>La pregunta es cuál elegir tú.</span></h2>
+      <p class="ja-intro-text ja-fade">En el primer semestre de 2025, las SUV representaron la categoría de mayor crecimiento en el mercado automotor colombiano: +37,6% frente al mismo período del año anterior. No es moda, es una decisión racional. Las vías del Caribe colombiano, el tráfico de Cartagena y Barranquilla y la necesidad de espacio para la familia hacen que una SUV sea hoy el vehículo más versátil del mercado.</p>
+      <p class="ja-intro-text ja-fade">Pero el mercado es amplio: más de 30 modelos disponibles, desde $55 millones hasta $250 millones, con diferencias técnicas que cambian completamente la experiencia de uso. Esta guía te da las herramientas para decidir bien, con datos concretos y sin confusión.</p>
+
+      <div class="ja-cards-2col">
+        <div class="ja-data-card ja-fade">
+          <div class="ja-number">57.747</div>
+          <div class="ja-label">SUV matriculadas · 1er semestre 2025</div>
+          <p class="ja-desc">Crecimiento del 37,6% frente al mismo período de 2024, según Andemos. El mercado SUV en Colombia no para de crecer.</p>
+        </div>
+        <div class="ja-data-card ja-fade ja-fade-delay-1">
+          <div class="ja-number">+49%</div>
+          <div class="ja-label">Crecimiento de SUV híbridas en 2025</div>
+          <p class="ja-desc">19.827 unidades de SUV híbridas vendidas en el primer semestre. La electrificación ya llegó al Caribe colombiano.</p>
+        </div>
+      </div>
+
+      <div class="ja-alert ja-fade">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <span>En Juanautos tienes la gama SUV Renault completa disponible en Cartagena y Barranquilla — desde $82.819.764 con garantía de fábrica de 3 años o 100.000 km.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 3a. TECNOLOGÍA ══════════════════ -->
+  <section class="ja-tech ja-section">
+    <div class="ja-container">
+      <span class="ja-section-label ja-fade">Tecnología</span>
+      <h2 class="ja-section-title ja-fade">Lo que hace diferentes<br>a los modelos Renault SUV</h2>
+      <p class="ja-intro-text ja-fade">Cada modelo de la gama Renault tiene características técnicas que responden a un tipo de uso específico. Aquí los tres pilares que los diferencian en el mercado colombiano.</p>
+
+      <div class="ja-icon-boxes">
+        <div class="ja-icon-box ja-fade">
+          <div class="ja-icon">
+            <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3>Sistema Híbrido E-Tech</h3>
+          <p>Combina motor a gasolina con motor eléctrico. Sin enchufar, sin cambiar tu rutina. El sistema recupera energía en cada frenada y prioriza el motor eléctrico en el tráfico lento de Cartagena y Barranquilla. Resultado: hasta 22 km/l en ciclo combinado — hasta 40% menos consumo que un motor convencional equivalente.</p>
+        </div>
+        <div class="ja-icon-box ja-fade ja-fade-delay-1">
+          <div class="ja-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          </div>
+          <h3>Altura al suelo para el Caribe</h3>
+          <p>La Duster y Duster E-Tech tienen 210 mm de altura al suelo — diseñados para superar las vías del Caribe colombiano, municipios costeros y zonas de lluvia sin comprometer la seguridad ni el consumo. Con opción de tracción 4x4 para salidas de mayor exigencia.</p>
+        </div>
+        <div class="ja-icon-box ja-fade ja-fade-delay-2">
+          <div class="ja-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 0 1 7-7zm0 9.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>
+          </div>
+          <h3>Tecnología Easy Link</h3>
+          <p>Pantalla de 10 pulgadas con Android Auto y Apple CarPlay de serie. Cámaras de reversa y sistemas de asistencia incluidos en la mayoría de versiones. La diferencia entre versiones del mismo modelo puede ser de $10 a $20 millones — te asesoramos para elegir la versión correcta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 4. TABLA DE RAZONES ══════════════════ -->
+  <section class="ja-reasons ja-section">
+    <div class="ja-container">
+      <span class="ja-section-label ja-fade">Razones concretas</span>
+      <h2 class="ja-section-title ja-fade">9 razones para elegir<br><span>una SUV Renault Juanautos</span></h2>
+
+      <div class="ja-table-wrap ja-fade">
+        <table class="ja-reasons-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Razón</th>
+              <th>Por qué importa</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="ja-num-col">01</td>
+              <td class="ja-reason-col">210 mm de altura al suelo (Duster)</td>
+              <td class="ja-why-col">Supera badenes, vías destapadas y zonas de inundación del Caribe sin dañar la suspensión ni el chasis.</td>
+            </tr>
+            <tr>
+              <td class="ja-num-col">02</td>
+              <td class="ja-reason-col">Hasta 22 km/l con tecnología E-Tech</td>
+              <td class="ja-why-col">En tráfico lento el motor eléctrico trabaja más horas. Ahorro estimado de $319.000 a $412.000 mensuales frente a un motor convencional.</td>
+            </tr>
+            <tr>
+              <td class="ja-num-col">03</td>
+              <td class="ja-reason-col">Garantía 3 años o 100.000 km</td>
+              <td class="ja-why-col">Garantía de fábrica Renault en todos los modelos. Servicio técnico autorizado en Cartagena y Barranquilla.</td>
+            </tr>
+            <tr>
+              <td class="ja-num-col">04</td>
+              <td class="ja-reason-col">Baúl entre 400 y 475 litros (Duster)</td>
+              <td class="ja-why-col">Capacidad real para viajes familiares: equipaje, mercado, equipo deportivo. Más espacio que la mayoría de SUV compactas del segmento.</td>
+            </tr>
+            <tr>
+              <td class="ja-num-col">05</td>
+              <td class="ja-reason-col">Opción tracción 4x4 disponible</td>
+              <td class="ja-why-col">Para quienes van a municipios del Caribe o carreteras sin pavimentar. No todos los modelos del segmento ofrecen 4x4 a este precio.</td>
+            </tr>
+            <tr>
+              <td class="ja-num-col">06</td>
+              <td class="ja-reason-col">Gama desde $82.819.764</td>
+              <td class="ja-why-col">Punto de entrada al mundo SUV sin sacrificar calidad de construcción. Cinco modelos disponibles para diferentes presupuestos y usos.</td>
+            </tr>
+            <tr>
+              <td class="ja-num-col">07</td>
+              <td class="ja-reason-col">Sin enchufar en híbridos E-Tech</td>
+              <td class="ja-why-col">Los modelos híbridos de Renault recargan la batería solos mientras conduces. No dependes de infraestructura de carga eléctrica.</td>
+            </tr>
+            <tr>
+              <td class="ja-num-col">08</td>
+              <td class="ja-reason-col">Concesionario en Cartagena y Barranquilla</td>
+              <td class="ja-why-col">Servicio, repuestos y posventa en la Costa. No tienes que viajar a Bogotá o Medellín para mantenimientos especializados.</td>
+            </tr>
+            <tr>
+              <td class="ja-num-col">09</td>
+              <td class="ja-reason-col">Android Auto y Apple CarPlay de serie</td>
+              <td class="ja-why-col">En la mayoría de versiones de la gama actual. No es un opcional extra que infle el precio final del vehículo.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 5. CARACTERÍSTICAS PRINCIPALES ══════════════════ -->
+  <section class="ja-features ja-section">
+    <div class="ja-container">
+      <span class="ja-section-label ja-fade">La gama completa</span>
+      <h2 class="ja-section-title ja-fade">5 modelos SUV Renault<br><span>disponibles hoy en Juanautos</span></h2>
+      <p class="ja-intro-text ja-fade">Desde la SUV urbana más accesible hasta la SUV mediana premium más completa. Toda la gama Renault disponible en Cartagena y Barranquilla, con inventario para entrega inmediata en los modelos más solicitados.</p>
+
+      <div class="ja-fullwidth-img ja-fade">
+        <div class="ja-img-placeholder" style="min-height:280px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span>📸 Imagen full-width<br><small>Sube aquí la foto de la flota SUV Renault o una imagen de paisaje del Caribe colombiano</small></span>
+        </div>
+      </div>
+
+      <div class="ja-icon-boxes">
+        <div class="ja-icon-box ja-fade" style="background:var(--ja-light); border-color:#ddd;">
+          <div class="ja-icon">
+            <svg viewBox="0 0 24 24"><path d="M20 7H4C2.9 7 2 7.9 2 9v10c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2zm0 12H4V9h16v10zM12 3H4v2h8V3zm8 0h-6v2h6V3z"/></svg>
+          </div>
+          <h3 style="color:var(--ja-black);">SUV Urbana — Kardian</h3>
+          <p style="color:var(--ja-gray);">Motor turbo 1.0L TCe. Pantalla 10". Desde <strong>$83.990.000</strong>. La entrada perfecta al mundo SUV para uso en ciudad.</p>
+        </div>
+        <div class="ja-icon-box ja-fade ja-fade-delay-1" style="background:var(--ja-light); border-color:#ddd;">
+          <div class="ja-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 6.5l-1-1.5H4L3 6.5v8l1 1.5h1v1.5h2V16h10v1.5h2V16h1l1-1.5V6.5zM5 13V8h14v5H5zm2.5-1.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm9 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>
+          </div>
+          <h3 style="color:var(--ja-black);">SUV Compacta — Duster</h3>
+          <p style="color:var(--ja-gray);">Motor 1.3T · 150 HP · 210 mm · 4x4 disponible. Desde <strong>$82.819.764</strong>. La más versátil del Caribe.</p>
+        </div>
+        <div class="ja-icon-box ja-fade ja-fade-delay-2" style="background:var(--ja-light); border-color:#ddd;">
+          <div class="ja-icon">
+            <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3 style="color:var(--ja-black);">SUV Híbrida — Duster &amp; Arkana E-Tech</h3>
+          <p style="color:var(--ja-gray);">Duster E-Tech desde <strong>$125.990.000</strong>. Arkana E-Tech desde <strong>$124.490.000</strong>. Tecnología híbrida full sin enchufar — hasta 22 km/l en ciclo combinado.</p>
+        </div>
+        <div class="ja-icon-box ja-fade ja-fade-delay-3" style="background:var(--ja-black); border-color:var(--ja-yellow); border-top-width:4px; grid-column: 1 / -1;">
+          <div style="display:grid; grid-template-columns:auto 1fr; gap:28px; align-items:center;">
+            <div class="ja-icon" style="width:56px; height:56px; flex-shrink:0;">
+              <svg viewBox="0 0 24 24" style="width:28px;height:28px;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+            </div>
+            <div>
+              <div style="display:flex; align-items:center; gap:12px; margin-bottom:10px; flex-wrap:wrap;">
+                <h3 style="color:var(--ja-yellow); margin:0; font-size:20px;">SUV Premium — Renault Koleos E-Tech Hybrid</h3>
+                <span style="background:var(--ja-yellow); color:var(--ja-black); font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; padding:4px 10px; border-radius:2px; white-space:nowrap;">Modelo Premium</span>
+              </div>
+              <p style="color:rgba(255,255,255,0.75); font-size:15px; line-height:1.65; margin-bottom:16px;">La SUV más completa de la gama Renault en Colombia. Motor híbrido full 1.8L con ~190 HP de potencia combinada y un consumo aproximado de 20 km/l. Cinco pasajeros con espacio real en los tres puestos traseros, sistemas avanzados de asistencia a la conducción y acabados premium. Para familias que no quieren elegir entre espacio, tecnología y eficiencia.</p>
+              <div style="display:flex; gap:24px; flex-wrap:wrap;">
+                <div style="border-left:3px solid var(--ja-yellow); padding-left:12px;">
+                  <div style="font-size:22px; font-weight:700; color:var(--ja-yellow); line-height:1;">~190 HP</div>
+                  <div style="font-size:12px; color:rgba(255,255,255,0.5); text-transform:uppercase; letter-spacing:1px;">Potencia combinada</div>
+                </div>
+                <div style="border-left:3px solid var(--ja-yellow); padding-left:12px;">
+                  <div style="font-size:22px; font-weight:700; color:var(--ja-yellow); line-height:1;">20 km/l</div>
+                  <div style="font-size:12px; color:rgba(255,255,255,0.5); text-transform:uppercase; letter-spacing:1px;">Consumo aprox.</div>
+                </div>
+                <div style="border-left:3px solid var(--ja-yellow); padding-left:12px;">
+                  <div style="font-size:22px; font-weight:700; color:var(--ja-yellow); line-height:1;">$169.990.000</div>
+                  <div style="font-size:12px; color:rgba(255,255,255,0.5); text-transform:uppercase; letter-spacing:1px;">Desde</div>
+                </div>
+                <div style="border-left:3px solid var(--ja-yellow); padding-left:12px;">
+                  <div style="font-size:22px; font-weight:700; color:var(--ja-yellow); line-height:1;">$412K/mes</div>
+                  <div style="font-size:12px; color:rgba(255,255,255,0.5); text-transform:uppercase; letter-spacing:1px;">Ahorro estimado</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ja-detail-cards">
+        <div class="ja-detail-card ja-fade">
+          <h4>Entrega inmediata</h4>
+          <p>Juanautos mantiene inventario de los modelos más solicitados para entrega sin espera. Para versiones o colores específicos: 2 a 6 semanas.</p>
+        </div>
+        <div class="ja-detail-card ja-fade ja-fade-delay-1">
+          <h4>Financiación disponible</h4>
+          <p>Opciones de crédito y leasing en todos los modelos. Consulta las condiciones actuales directamente con nuestro equipo comercial en Cartagena o Barranquilla.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 6. PASOS NUMERADOS ══════════════════ -->
+  <section class="ja-steps ja-section">
+    <div class="ja-container">
+      <span class="ja-section-label ja-fade" style="background:var(--ja-black); color:var(--ja-yellow);">Por qué Juanautos</span>
+      <h2 class="ja-section-title ja-fade" style="color:var(--ja-black);">Lo que no obtienes<br>en cualquier concesionario</h2>
+
+      <div class="ja-steps-grid">
+        <div class="ja-step-box ja-fade">
+          <span class="ja-step-num">01</span>
+          <h3>Concesionario autorizado en la Costa</h3>
+          <p>Somos el único concesionario Renault con presencia física en Cartagena (Pie Del Cerro) y Barranquilla (Vía 40). Sin viajes a Bogotá para el servicio posventa.</p>
+        </div>
+        <div class="ja-step-box ja-fade ja-fade-delay-1">
+          <span class="ja-step-num">02</span>
+          <h3>Taller especializado E-Tech</h3>
+          <p>Técnicos certificados en tecnología híbrida Renault en ambas sedes. La tecnología E-Tech requiere diagnóstico especializado — tenemos el equipo correcto en la Costa Caribe.</p>
+        </div>
+        <div class="ja-step-box ja-fade ja-fade-delay-2">
+          <span class="ja-step-num">03</span>
+          <h3>Test drive sin costo ni compromiso</h3>
+          <p>Agenda tu prueba de manejo del modelo que te interesa antes de tomar cualquier decisión. Sin presión, sin compromiso, con el tiempo que necesites.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 7. COMPARATIVA ══════════════════ -->
+  <section class="ja-compare ja-section">
+    <div class="ja-container">
+      <span class="ja-section-label ja-fade">Comparativa</span>
+      <h2 class="ja-section-title ja-fade">Otras camionetas vs.<br><span>Renault en Juanautos</span></h2>
+
+      <div class="ja-compare-grid">
+        <div class="ja-compare-col ja-col-bad ja-fade">
+          <h3>❌ Otras camionetas</h3>
+          <div class="ja-compare-item">
+            <svg class="ja-ci-icon" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            <span>Servicio posventa lejos de la Costa — tienes que viajar o buscar talleres no autorizados.</span>
+          </div>
+          <div class="ja-compare-item">
+            <svg class="ja-ci-icon" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            <span>Consumos entre 10 y 14 km/l en ciudad — gasolina cara con el tráfico del Caribe.</span>
+          </div>
+          <div class="ja-compare-item">
+            <svg class="ja-ci-icon" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            <span>Garantía limitada o con condiciones que no aplican en la Costa.</span>
+          </div>
+          <div class="ja-compare-item">
+            <svg class="ja-ci-icon" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            <span>Sin opción de prueba de manejo real o con presión de tiempo en la sala de ventas.</span>
+          </div>
+          <div class="ja-compare-item">
+            <svg class="ja-ci-icon" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            <span>Tecnología opcional que se cobra aparte — el precio que ves no es el precio final.</span>
+          </div>
+        </div>
+
+        <div class="ja-compare-col ja-col-good ja-fade ja-fade-delay-1">
+          <h3>✅ Renault en Juanautos</h3>
+          <div class="ja-compare-item">
+            <svg class="ja-ci-icon" viewBox="0 0 24 24" fill="none" stroke="#EFDF00" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Servicio técnico autorizado en Cartagena y Barranquilla — a 5 minutos de donde estás.</span>
+          </div>
+          <div class="ja-compare-item">
+            <svg class="ja-ci-icon" viewBox="0 0 24 24" fill="none" stroke="#EFDF00" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Hasta 22 km/l con E-Tech — ahorro estimado de $319.000 a $412.000 por mes en combustible.</span>
+          </div>
+          <div class="ja-compare-item">
+            <svg class="ja-ci-icon" viewBox="0 0 24 24" fill="none" stroke="#EFDF00" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Garantía de fábrica 3 años o 100.000 km en todos los modelos.</span>
+          </div>
+          <div class="ja-compare-item">
+            <svg class="ja-ci-icon" viewBox="0 0 24 24" fill="none" stroke="#EFDF00" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Test drive sin costo ni compromiso — maneja antes de decidir, sin presión de ventas.</span>
+          </div>
+          <div class="ja-compare-item">
+            <svg class="ja-ci-icon" viewBox="0 0 24 24" fill="none" stroke="#EFDF00" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Android Auto, Apple CarPlay y cámara de reversa de serie en la mayoría de versiones.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ja-compare-boxes">
+        <div class="ja-compare-box ja-fade">
+          <div class="ja-cb-stat">22 km/l</div>
+          <p>Consumo de los modelos E-Tech en ciclo combinado — hasta 40% menos que un motor convencional.</p>
+        </div>
+        <div class="ja-compare-box ja-fade ja-fade-delay-1">
+          <div class="ja-cb-stat">$412K</div>
+          <p>Ahorro mensual estimado en combustible con el Koleos E-Tech vs. una SUV mediana a gasolina.</p>
+        </div>
+        <div class="ja-compare-box ja-fade ja-fade-delay-2">
+          <div class="ja-cb-stat">100K km</div>
+          <p>Cobertura de la garantía de fábrica Renault — 3 años o 100.000 kilómetros, lo que ocurra primero.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 8. AUDIENCIA ══════════════════ -->
+  <section class="ja-audience ja-section">
+    <div class="ja-container">
+      <span class="ja-section-label ja-fade">¿Para quién es?</span>
+      <h2 class="ja-section-title ja-fade">¿Cuál de estos perfiles<br><span>eres tú?</span></h2>
+
+      <div class="ja-audience-boxes">
+        <div class="ja-audience-box ja-fade">
+          <span class="ja-ab-emoji">🏙️</span>
+          <h3>El profesional urbano en Cartagena o Barranquilla</h3>
+          <p>Necesitas movilidad en ciudad con un vehículo que transmita imagen y no te consuma el sueldo en gasolina. El Kardian o el Arkana E-Tech son tu opción — tecnología sin sacrificar eficiencia.</p>
+          <span class="ja-ab-tag">Kardian · Arkana E-Tech</span>
+        </div>
+        <div class="ja-audience-box ja-fade ja-fade-delay-1">
+          <span class="ja-ab-emoji">👨‍👩‍👧‍👦</span>
+          <h3>La familia que mezcla ciudad y carretera</h3>
+          <p>Cartagena de semana, municipios del Caribe los fines de semana. Necesitas espacio, altura al suelo y combustible eficiente. La Duster o Duster E-Tech están diseñadas exactamente para ti.</p>
+          <span class="ja-ab-tag">Duster · Duster E-Tech</span>
+        </div>
+        <div class="ja-audience-box ja-fade ja-fade-delay-2">
+          <span class="ja-ab-emoji">💼</span>
+          <h3>El ejecutivo que prioriza confort y tecnología</h3>
+          <p>Máximo espacio, acabados premium, tecnología de conducción asistida y un motor híbrido que reduce los costos operativos mensuales. El Koleos E-Tech es la SUV más completa de la gama.</p>
+          <span class="ja-ab-tag">Koleos E-Tech Hybrid</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 9. INFOGRAFÍA ══════════════════ -->
+  <section class="ja-infografia ja-section">
+    <div class="ja-container">
+      <span class="ja-section-label ja-fade">Infografía</span>
+      <h2 class="ja-section-title ja-fade">La gama SUV Renault<br><span>en un vistazo</span></h2>
+      <div class="ja-fullwidth-img ja-fade" style="margin-top:32px;">
+        <div class="ja-img-placeholder" style="min-height:340px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span>📊 Infografía de la Gama SUV Renault<br><small>Sube aquí la infografía comparativa de modelos en WordPress</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 10. CONCLUSIÓN ══════════════════ -->
+  <section class="ja-conclusion ja-section">
+    <div class="ja-container">
+      <div class="ja-conclusion-block ja-fade">
+        <h2>No existe la SUV perfecta en abstracto. Existe la correcta para ti.</h2>
+        <p>El mercado colombiano ofrece más opciones que nunca, pero eso también significa más riesgo de elegir mal. Una SUV que consume el doble de lo necesario, sin servicio autorizado cerca o sin la altura al suelo que tus vías requieren, es una decisión costosa a largo plazo.</p>
+        <p>En Juanautos tenemos la gama SUV Renault completa en Cartagena y Barranquilla — con asesores que conocen las vías del Caribe, los costos reales de mantenimiento y las diferencias concretas entre cada versión. Sin presión, con información real.</p>
+        <p>El siguiente paso no cuesta nada: agenda tu test drive, visítanos en cualquiera de nuestras sedes o escríbenos por WhatsApp ahora mismo.</p>
+        <a href="https://wa.me/573009121827?text=Hola%2C%20quiero%20agendar%20un%20test%20drive%20de%20una%20SUV%20Renault" class="ja-btn-whatsapp" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Hablar con un asesor ahora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ 11. FAQ ══════════════════ -->
+  <section class="ja-faq ja-section">
+    <div class="ja-container">
+      <span class="ja-section-label ja-fade">Preguntas frecuentes</span>
+      <h2 class="ja-section-title ja-fade">Lo que siempre preguntan<br><span>antes de comprar</span></h2>
+
+      <div class="ja-faq-list">
+        <div class="ja-faq-item ja-fade">
+          <button class="ja-faq-question">
+            ¿Cuánto cuesta una camioneta SUV en Colombia en 2025?
+            <span class="ja-faq-arrow"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="ja-faq-answer">
+            <p>El rango va desde $55 millones hasta más de $250 millones en SUV premium. En la gama Juanautos, los precios van desde $82.819.764 (Renault Duster) hasta $169.990.000 (Renault Koleos E-Tech Hybrid). Todos los precios actualizados en renault.juanautos.com.co. Recuerda sumar SOAT, impuesto de rodamiento y seguro todo riesgo al presupuesto total.</p>
+          </div>
+        </div>
+
+        <div class="ja-faq-item ja-fade">
+          <button class="ja-faq-question">
+            ¿Vale la pena una SUV híbrida en Colombia?
+            <span class="ja-faq-arrow"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="ja-faq-answer">
+            <p>Para la mayoría de compradores con uso principalmente urbano, sí. El mayor precio de entrada (entre $35 y $40 millones más que la versión gasolina) se recupera en ahorro de combustible entre 4 y 6 años según el kilometraje. En Cartagena y Barranquilla, el tráfico lento hace que el motor eléctrico trabaje más horas, lo que amplifica el ahorro. Además, en varias ciudades colombianas los vehículos híbridos tienen beneficios como exención de pico y placa.</p>
+          </div>
+        </div>
+
+        <div class="ja-faq-item ja-fade">
+          <button class="ja-faq-question">
+            ¿Cuál SUV Renault es mejor para el clima de Cartagena y Barranquilla?
+            <span class="ja-faq-arrow"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="ja-faq-answer">
+            <p>La tecnología híbrida E-Tech tiene ventaja en el Caribe: en tráfico lento el motor eléctrico trabaja más, generando menos calor que el térmico. Para vías destapadas o salidas hacia municipios del Caribe, la Duster y Duster E-Tech son las más robustas por su altura al suelo de 210 mm y su suspensión reforzada. Si el uso es principalmente urbano en la ciudad, el Kardian o el Arkana E-Tech son opciones más ágiles.</p>
+          </div>
+        </div>
+
+        <div class="ja-faq-item ja-fade">
+          <button class="ja-faq-question">
+            ¿Necesito enchufar las SUV híbridas Renault?
+            <span class="ja-faq-arrow"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="ja-faq-answer">
+            <p>No. Los modelos E-Tech de Renault (Duster E-Tech, Arkana E-Tech y Koleos E-Tech) son híbridos full no enchufables (HEV). La batería se recarga automáticamente mientras conduces, gracias al frenado regenerativo y la gestión automática del sistema. No necesitas cables, estaciones de carga ni cambiar ningún hábito de manejo.</p>
+          </div>
+        </div>
+
+        <div class="ja-faq-item ja-fade">
+          <button class="ja-faq-question">
+            ¿Puedo hacer un test drive antes de decidir?
+            <span class="ja-faq-arrow"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="ja-faq-answer">
+            <p>Sí. Puedes visitar nuestra sede en Cartagena (Pie Del Cerro Cll 30 N° 18A-104) o en Barranquilla (Via 40 # 77B 59). También puedes agendar una prueba de manejo sin costo ni compromiso escribiéndonos por WhatsApp al +57 300 912 18 27 o por renault.juanautos.com.co. Sin presión, sin plazos.</p>
+          </div>
+        </div>
+
+        <div class="ja-faq-item ja-fade">
+          <button class="ja-faq-question">
+            ¿Cuánto tarda la entrega de un vehículo Renault en Juanautos?
+            <span class="ja-faq-arrow"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="ja-faq-answer">
+            <p>Juanautos mantiene inventario de los modelos más solicitados para entrega inmediata. Para versiones o colores específicos, el tiempo puede ser de 2 a 6 semanas. Consulta la disponibilidad actual directamente con nuestro equipo al +57 300 912 18 27 o visítanos en cualquiera de las dos sedes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ja-faq-cta ja-fade">
+      <div class="ja-container" style="text-align:center;">
+        <h3>¿Listo para elegir tu SUV?</h3>
+        <p>Escríbenos ahora. Un asesor en Cartagena o Barranquilla te responde hoy.</p>
+        <a href="https://wa.me/573009121827?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20modelos%20SUV%20Renault" class="ja-btn-whatsapp" target="_blank" rel="noopener" style="display:inline-flex;">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Contactar a un asesor
+        </a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ── JAVASCRIPT: Acordeón FAQ + Animaciones ── -->
+<script>
+(function() {
+  // FAQ Accordion
+  document.querySelectorAll('.ja-faq-question').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var item = this.closest('.ja-faq-item');
+      var isOpen = item.classList.contains('ja-open');
+      // Cerrar todos
+      document.querySelectorAll('.ja-faq-item').forEach(function(i) {
+        i.classList.remove('ja-open');
+      });
+      // Abrir el actual si estaba cerrado
+      if (!isOpen) {
+        item.classList.add('ja-open');
+      }
+    });
+  });
+
+  // IntersectionObserver fade-in
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('ja-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.ja-fade').forEach(function(el) {
+    observer.observe(el);
+  });
+})();
+</script>
