@@ -1,0 +1,1187 @@
+<!-- ALIANZA MOTOR · Artículo: 7 Razones Mantenimiento Renault Taller Autorizado -->
+<!-- Theme: Nouvlr · Amarillo #EFDF00 · Gris #D9D9D6 · Negro #000000 · Blanco #FFFFFF -->
+<style>
+@font-face {
+  font-family: 'Nouvlr';
+  src: url('https://www.renault.juanautos.com.co/wp-content/uploads/2024/12/NouvelRRegular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --negro   : #000000;
+  --oscuro  : #1A1A1A;
+  --blanco  : #FFFFFF;
+  --amarillo: #EFDF00;
+  --gris    : #D9D9D6;
+  --gris2   : #666666;
+  --font    : 'Nouvlr', 'Space Grotesk', sans-serif;
+  --ease    : all 0.3s cubic-bezier(0.4,0,0.2,1);
+  --max     : 1140px;
+  --art     : 780px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+.am-wrap {
+  font-family: var(--font);
+  background: var(--oscuro);
+  color: var(--blanco);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── BARRA DE PROGRESO ─── */
+.am-progress {
+  position: fixed;
+  top: 0; left: 0;
+  height: 4px;
+  width: 0%;
+  background: var(--amarillo);
+  z-index: 9999;
+  transition: width 0.1s linear;
+  pointer-events: none;
+}
+
+/* ─── NAV ─── */
+.am-nav {
+  position: sticky;
+  top: 0;
+  background: var(--negro);
+  border-bottom: 2px solid var(--amarillo);
+  z-index: 900;
+  padding: 0 24px;
+}
+.am-nav__inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+.am-nav__logo {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  color: var(--blanco);
+}
+.am-nav__logo span { color: var(--amarillo); }
+.am-nav__links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+.am-nav__links a {
+  color: var(--gris);
+  text-decoration: none;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: var(--ease);
+}
+.am-nav__links a:hover { color: var(--amarillo); }
+.am-nav__cta {
+  background: var(--amarillo);
+  color: var(--negro) !important;
+  padding: 8px 20px;
+  font-weight: 700;
+  font-size: 0.8rem !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  text-decoration: none;
+  transition: var(--ease);
+}
+.am-nav__cta:hover { background: #d4c700 !important; color: var(--negro) !important; }
+
+@media (max-width: 640px) {
+  .am-nav__links { display: none; }
+}
+
+/* ─── HERO ─── */
+.am-hero {
+  background: var(--negro);
+  padding: 72px 24px;
+  position: relative;
+  overflow: hidden;
+  border-left: 5px solid var(--amarillo);
+}
+.am-hero__bg-text {
+  position: absolute;
+  bottom: -10px; right: -10px;
+  font-size: clamp(80px, 15vw, 180px);
+  font-weight: 900;
+  color: rgba(255,255,255,0.025);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: -0.04em;
+}
+.am-hero__inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.am-hero__content { display: flex; flex-direction: column; }
+.am-hero__img-wrap {
+  position: relative;
+  border: 1px dashed rgba(255,255,255,0.1);
+  aspect-ratio: 4/3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--gris2);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: #111;
+  overflow: hidden;
+}
+.am-hero__img-wrap img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.am-hero__img-label {
+  position: absolute;
+  bottom: 12px; left: 12px;
+  background: rgba(0,0,0,0.7);
+  color: var(--gris);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-left: 2px solid var(--amarillo);
+}
+@media (max-width: 640px) {
+  .am-hero__inner { grid-template-columns: 1fr; }
+  .am-hero__img-wrap { aspect-ratio: 16/9; }
+}
+.am-hero__eyebrow {
+  display: inline-block;
+  background: var(--amarillo);
+  color: var(--negro);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  margin-bottom: 24px;
+}
+.am-hero__h1 {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.1;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--blanco);
+  margin-bottom: 20px;
+}
+.am-hero__h1 em {
+  font-style: normal;
+  color: var(--amarillo);
+}
+.am-hero__sub {
+  font-size: 1.1rem;
+  color: var(--gris);
+  margin-bottom: 32px;
+  max-width: 620px;
+  line-height: 1.7;
+}
+.am-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.78rem;
+  color: var(--gris2);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.am-hero__meta span { display: flex; align-items: center; gap: 6px; }
+.am-hero__meta span::before { content: '■'; color: var(--amarillo); font-size: 0.5rem; }
+
+/* ─── IMAGEN PRINCIPAL ─── */
+.am-cover {
+  background: var(--negro);
+  padding: 0;
+  position: relative;
+}
+.am-cover__img {
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+  display: block;
+}
+.am-cover__placeholder {
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  background: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--gris2);
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px dashed rgba(255,255,255,0.1);
+}
+.am-cover__placeholder svg { opacity: 0.25; }
+.am-cover__label {
+  position: absolute;
+  bottom: 16px; right: 16px;
+  background: rgba(0,0,0,0.7);
+  color: var(--gris);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border-left: 2px solid var(--amarillo);
+}
+
+/* ─── CUERPO ARTÍCULO ─── */
+.am-body {
+  background: var(--blanco);
+  color: var(--negro);
+}
+.am-body__inner {
+  max-width: var(--art);
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+/* STATS GRID */
+.am-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 56px;
+}
+.am-stat {
+  background: var(--negro);
+  padding: 28px 20px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.am-stat.am-visible { opacity: 1; transform: translateY(0); }
+.am-stat__num {
+  display: block;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 900;
+  color: var(--amarillo);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.am-stat__label {
+  font-size: 0.78rem;
+  color: var(--gris);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+@media (max-width: 640px) {
+  .am-stats { grid-template-columns: 1fr; }
+}
+
+/* INTRO TEXT */
+.am-intro {
+  border-left: 4px solid var(--amarillo);
+  padding: 20px 24px;
+  margin-bottom: 48px;
+  background: rgba(239,223,0,0.05);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.am-intro.am-visible { opacity: 1; transform: translateY(0); }
+.am-intro p {
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: var(--oscuro);
+}
+
+/* PULL QUOTE */
+.am-quote {
+  background: var(--negro);
+  padding: 40px 36px;
+  margin-bottom: 56px;
+  position: relative;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.am-quote.am-visible { opacity: 1; transform: translateY(0); }
+.am-quote::before {
+  content: '"';
+  position: absolute;
+  top: -8px; left: 24px;
+  font-size: 120px;
+  color: var(--amarillo);
+  line-height: 1;
+  font-family: Georgia, serif;
+  opacity: 0.7;
+}
+.am-quote p {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--blanco);
+  font-style: italic;
+  position: relative;
+  z-index: 2;
+}
+.am-quote cite {
+  display: block;
+  margin-top: 16px;
+  font-size: 0.8rem;
+  color: var(--amarillo);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-style: normal;
+}
+
+/* H2 NUMERADOS */
+.am-reason {
+  margin-bottom: 52px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.am-reason.am-visible { opacity: 1; transform: translateY(0); }
+.am-reason__head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.am-reason__num {
+  width: 44px; height: 44px;
+  background: var(--amarillo);
+  color: var(--negro);
+  font-size: 1.1rem;
+  font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+.am-reason__title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--negro);
+  line-height: 1.2;
+  padding-bottom: 6px;
+  border-bottom: 3px solid var(--amarillo);
+  flex: 1;
+}
+.am-reason p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+/* INFO BOX */
+.am-infobox {
+  background: var(--negro);
+  border-top: 3px solid var(--amarillo);
+  padding: 24px 28px;
+  margin-top: 20px;
+}
+.am-infobox ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.am-infobox li {
+  display: flex;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--gris);
+  line-height: 1.5;
+}
+.am-infobox li::before {
+  content: '■';
+  color: var(--amarillo);
+  flex-shrink: 0;
+  font-size: 0.7rem;
+  margin-top: 4px;
+}
+
+/* INLINE CTA */
+.am-cta-inline {
+  background: var(--negro);
+  border: 1px solid var(--amarillo);
+  padding: 32px 28px;
+  margin: 48px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.am-cta-inline.am-visible { opacity: 1; transform: translateY(0); }
+.am-cta-inline__text h3 {
+  font-size: 1.1rem;
+  color: var(--blanco);
+  margin-bottom: 6px;
+}
+.am-cta-inline__text p {
+  font-size: 0.875rem;
+  color: var(--gris2);
+}
+.am-cta-inline__btn {
+  background: #25D366;
+  color: var(--blanco);
+  text-decoration: none;
+  padding: 14px 28px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: var(--ease);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.am-cta-inline__btn:hover { background: #1da851; }
+
+/* CHECKLIST */
+.am-checklist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+.am-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.5;
+}
+.am-check-icon {
+  width: 24px; height: 24px;
+  background: var(--amarillo);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.am-check-icon svg { width: 12px; height: 12px; }
+
+/* TABLA COMPARATIVA */
+.am-table-wrap {
+  overflow-x: auto;
+  margin-top: 24px;
+}
+.am-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.am-table thead tr {
+  background: var(--negro);
+}
+.am-table thead th {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.am-table thead th:first-child { color: var(--amarillo); }
+.am-table thead th:not(:first-child) { color: var(--gris); text-align: center; }
+.am-table tbody tr {
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+.am-table tbody tr:hover { background: rgba(239,223,0,0.04); }
+.am-table tbody td {
+  padding: 12px 16px;
+  color: #333;
+  vertical-align: middle;
+}
+.am-table tbody td:not(:first-child) { text-align: center; }
+.am-badge-yes {
+  display: inline-block;
+  background: rgba(239,223,0,0.2);
+  color: #7a6f00;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  letter-spacing: 0.04em;
+}
+.am-badge-no {
+  display: inline-block;
+  background: rgba(0,0,0,0.07);
+  color: var(--gris2);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  letter-spacing: 0.04em;
+}
+
+/* ─── FAQ ─── */
+.am-faq {
+  background: var(--gris);
+  padding: 72px 24px;
+}
+.am-faq__inner {
+  max-width: var(--art);
+  margin: 0 auto;
+}
+.am-faq__label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--negro);
+  margin-bottom: 12px;
+}
+.am-faq__title {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  font-weight: 900;
+  color: var(--negro);
+  margin-bottom: 40px;
+  line-height: 1.15;
+}
+.am-faq-item {
+  border-bottom: 1px solid rgba(0,0,0,0.12);
+}
+.am-faq-q {
+  width: 100%;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 0;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--negro);
+  transition: var(--ease);
+}
+.am-faq-q:hover { color: var(--oscuro); }
+.am-faq-icon {
+  width: 28px; height: 28px;
+  border: 2px solid var(--negro);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  transition: var(--ease);
+  color: var(--negro);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+.am-faq-item.am-open .am-faq-icon {
+  background: var(--negro);
+  color: var(--amarillo);
+}
+.am-faq-a {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s cubic-bezier(0.4,0,0.2,1);
+}
+.am-faq-a-inner {
+  padding: 0 0 20px;
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.75;
+}
+
+/* ─── CTA FINAL ─── */
+.am-cta-final {
+  background: var(--amarillo);
+  padding: 80px 24px;
+  text-align: center;
+}
+.am-cta-final__inner { max-width: 680px; margin: 0 auto; }
+.am-cta-final h2 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 900;
+  color: var(--negro);
+  line-height: 1.15;
+  margin-bottom: 16px;
+  letter-spacing: -0.02em;
+}
+.am-cta-final p {
+  font-size: 1.05rem;
+  color: rgba(0,0,0,0.6);
+  margin-bottom: 36px;
+  line-height: 1.65;
+}
+.am-cta-final__btns {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.am-btn-negro {
+  background: var(--negro);
+  color: var(--amarillo);
+  text-decoration: none;
+  padding: 16px 36px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: var(--ease);
+  display: flex; align-items: center; gap: 8px;
+}
+.am-btn-negro:hover { background: var(--oscuro); }
+.am-btn-blanco {
+  background: var(--blanco);
+  color: var(--negro);
+  text-decoration: none;
+  padding: 16px 36px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: var(--ease);
+  display: flex; align-items: center; gap: 8px;
+}
+.am-btn-blanco:hover { background: var(--gris); }
+
+/* ─── FOOTER ─── */
+.am-footer {
+  background: var(--negro);
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding: 56px 24px 32px;
+}
+.am-footer__grid {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin-bottom: 40px;
+}
+.am-footer__brand {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--amarillo);
+  margin-bottom: 12px;
+}
+.am-footer__tagline {
+  font-size: 0.8rem;
+  color: var(--gris2);
+  line-height: 1.6;
+}
+.am-footer__col h4 {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gris);
+  margin-bottom: 16px;
+}
+.am-footer__col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.am-footer__col a {
+  font-size: 0.85rem;
+  color: #555;
+  text-decoration: none;
+  transition: var(--ease);
+}
+.am-footer__col a:hover { color: var(--amarillo); }
+.am-footer__copy {
+  max-width: var(--max);
+  margin: 0 auto;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.am-footer__copy p {
+  font-size: 0.78rem;
+  color: var(--gris2);
+}
+.am-footer__copy span {
+  font-size: 0.72rem;
+  color: #444;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+  .am-footer__grid { grid-template-columns: 1fr 1fr; }
+  .am-cta-inline { flex-direction: column; }
+}
+@media (max-width: 400px) {
+  .am-footer__grid { grid-template-columns: 1fr; }
+}
+
+/* ─── WHATSAPP FLOTANTE ─── */
+.am-wa {
+  position: fixed;
+  bottom: 28px; right: 28px;
+  width: 58px; height: 58px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 4px 24px rgba(37,211,102,0.45);
+  z-index: 999;
+  transition: var(--ease);
+}
+.am-wa:hover { transform: scale(1.1); box-shadow: 0 6px 32px rgba(37,211,102,0.6); }
+.am-wa svg { width: 30px; height: 30px; }
+
+/* ─── FADE IN ─── */
+.am-fade {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+.am-fade.am-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+
+<div class="am-wrap">
+
+  <!-- BARRA DE PROGRESO -->
+  <div class="am-progress" id="amProgress"></div>
+
+  <!-- NAV -->
+  <nav class="am-nav">
+    <div class="am-nav__inner">
+      <a href="#" class="am-nav__logo">Alianza <span>Motor</span></a>
+      <ul class="am-nav__links">
+        <li><a href="#">Taller &amp; Mantenimiento</a></li>
+        <li><a href="https://wa.me/573176441568?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Alianza%20Motor" class="am-nav__cta" target="_blank" rel="noopener">Agendar Cita</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="am-hero">
+    <div class="am-hero__bg-text">RENAULT</div>
+    <div class="am-hero__inner">
+      <!-- COLUMNA IZQUIERDA: TEXTO -->
+      <div class="am-hero__content">
+        <span class="am-hero__eyebrow">■ Taller &amp; Mantenimiento · Medellín</span>
+        <h1 class="am-hero__h1">7 Razones Para el <em>Mantenimiento Renault</em> en un Taller Autorizado</h1>
+        <p class="am-hero__sub">Cada intervención fuera de la red oficial puede costarte la garantía, el rendimiento y la seguridad. Esto es lo que marca la diferencia.</p>
+        <div class="am-hero__meta">
+          <span>Alianza Motor</span>
+          <span>Taller Certificado Renault</span>
+          <span>7 min de lectura</span>
+          <span>Mantenimiento</span>
+        </div>
+      </div>
+      <!-- COLUMNA DERECHA: IMAGEN -->
+      <div class="am-hero__img-wrap">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="opacity:0.25">
+          <rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/>
+          <polyline points="21 15 16 10 5 21"/>
+        </svg>
+        <p>Imagen del taller</p>
+        <div class="am-hero__img-label">Alianza Motor · Taller Certificado Renault</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUERPO -->
+  <article class="am-body">
+    <div class="am-body__inner">
+
+      <!-- STATS GRID -->
+      <div class="am-stats">
+        <div class="am-stat">
+          <span class="am-stat__num">+15%</span>
+          <span class="am-stat__label">Incremento en valor de reventa con historial certificado</span>
+        </div>
+        <div class="am-stat">
+          <span class="am-stat__num">100%</span>
+          <span class="am-stat__label">Repuestos originales con garantía de fábrica</span>
+        </div>
+        <div class="am-stat">
+          <span class="am-stat__num">7</span>
+          <span class="am-stat__label">Razones que marcan la diferencia</span>
+        </div>
+      </div>
+
+      <!-- INTRO TEXT -->
+      <div class="am-intro am-fade">
+        <p>Cuando buscas dónde llevar tu Renault, la decisión importa más de lo que parece. Un taller de barrio puede parecer más económico, pero cada intervención fuera de la red oficial puede costarte la garantía, el rendimiento y, en el peor caso, la seguridad de tu vehículo. En Alianza Motor trabajamos con los estándares, herramientas y repuestos que tu carro fue diseñado para recibir.</p>
+      </div>
+
+      <!-- PULL QUOTE -->
+      <blockquote class="am-quote am-fade">
+        <p>1 Técnico de nuestro Taller está plenamente Capacitado y Certificado por Renault. Un técnico Renault actúa con conocimiento específico — esa diferencia se nota en el diagnóstico, en el tiempo de reparación y en el resultado final.</p>
+        <cite>— Equipo Técnico · Alianza Motor</cite>
+      </blockquote>
+
+      <!-- RAZÓN 1 -->
+      <div class="am-reason am-fade">
+        <div class="am-reason__head">
+          <span class="am-reason__num">1</span>
+          <h2 class="am-reason__title">Técnicos Certificados Directamente por Renault</h2>
+        </div>
+        <p>No todos los mecánicos son iguales, y con Renault eso es especialmente cierto. Los vehículos de la marca cuentan con sistemas electrónicos, motores turbo y plataformas modulares que requieren formación específica y continua. En Alianza Motor, nuestros técnicos se capacitan directamente bajo los protocolos de Renault Colombia: conocen cada modelo desde adentro, con los boletines técnicos más recientes y el historial completo de actualizaciones de tu versión.</p>
+        <p>Cuando un mecánico no certificado interviene tu carro, actúa con conocimiento genérico. Un técnico Renault actúa con conocimiento específico. Esa diferencia se nota en el diagnóstico, en el tiempo de reparación y en el resultado final.</p>
+        <div class="am-infobox">
+          <ul>
+            <li>Un error de diagnóstico en un vehículo moderno puede generar daños en cadena que multiplican el costo de la reparación original.</li>
+            <li>La certificación no es un título decorativo: es garantía de diagnóstico correcto desde el primer intento.</li>
+            <li>Formación continua con boletines técnicos y actualizaciones de cada versión del modelo.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RAZÓN 2 -->
+      <div class="am-reason am-fade">
+        <div class="am-reason__head">
+          <span class="am-reason__num">2</span>
+          <h2 class="am-reason__title">Repuestos Originales con Garantía de Fábrica</h2>
+        </div>
+        <p>Los repuestos genéricos o de imitación tienen una tasa de falla significativamente mayor que los originales, especialmente en sistemas críticos como frenos, suspensión y dirección. En Alianza Motor utilizamos exclusivamente piezas originales Renault, fabricadas bajo los mismos estándares de la línea de producción del vehículo.</p>
+        <p>Cada repuesto original viene respaldado por la garantía del fabricante. Si una pieza falla dentro del período de cobertura, está protegida. Con un repuesto genérico, esa protección no existe y el costo recae sobre ti.</p>
+        <div class="am-infobox">
+          <ul>
+            <li>Usar repuestos no originales en un vehículo bajo garantía de fábrica puede anularla automáticamente.</li>
+            <li>La economía a corto plazo puede convertirse en una pérdida grande a mediano plazo.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- INLINE CTA -->
+      <div class="am-cta-inline am-fade">
+        <div class="am-cta-inline__text">
+          <h3>¿Tu Renault necesita mantenimiento?</h3>
+          <p>Agenda hoy con nuestro equipo certificado. Atención personalizada en Medellín.</p>
+        </div>
+        <a href="https://wa.me/573176441568?text=Hola%2C%20quiero%20agendar%20un%20mantenimiento%20para%20mi%20Renault" class="am-cta-inline__btn" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Escribir por WhatsApp
+        </a>
+      </div>
+
+      <!-- RAZÓN 3 -->
+      <div class="am-reason am-fade">
+        <div class="am-reason__head">
+          <span class="am-reason__num">3</span>
+          <h2 class="am-reason__title">Equipos de Diagnóstico Oficiales Renault (CLIP)</h2>
+        </div>
+        <p>Los Renault modernos, especialmente desde la plataforma CMF, tienen una arquitectura electrónica compleja con múltiples ECUs comunicándose en tiempo real. El único escáner que puede leer y programar estos sistemas al nivel completo es el equipo de diagnóstico oficial Renault, conocido como CLIP.</p>
+        <p>Los escáneres multimarca leen fallas básicas, pero no acceden a todas las funciones del vehículo: no pueden programar nuevas llaves, actualizar el firmware del motor, hacer calibraciones ADAS ni activar funciones específicas del fabricante. En Alianza Motor contamos con la herramienta oficial.</p>
+        <ul class="am-checklist">
+          <li><span class="am-check-icon"><svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5"><polyline points="1 6 4.5 9.5 11 2.5"/></svg></span>Programación de llaves y módulos de control</li>
+          <li><span class="am-check-icon"><svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5"><polyline points="1 6 4.5 9.5 11 2.5"/></svg></span>Actualización de firmware del motor</li>
+          <li><span class="am-check-icon"><svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5"><polyline points="1 6 4.5 9.5 11 2.5"/></svg></span>Calibración de sistemas ADAS</li>
+          <li><span class="am-check-icon"><svg viewBox="0 0 12 12" fill="none" stroke="#000" stroke-width="2.5"><polyline points="1 6 4.5 9.5 11 2.5"/></svg></span>Diagnóstico completo de todas las ECUs del vehículo</li>
+        </ul>
+      </div>
+
+      <!-- RAZÓN 4 -->
+      <div class="am-reason am-fade">
+        <div class="am-reason__head">
+          <span class="am-reason__num">4</span>
+          <h2 class="am-reason__title">Conservas la Garantía de Fábrica Intacta</h2>
+        </div>
+        <p>Renault otorga garantía de fábrica sobre sus vehículos nuevos, pero esa garantía tiene condiciones claras: el mantenimiento debe realizarse en talleres de la red oficial y con repuestos originales. Saltarte esa condición una sola vez puede ser suficiente para que el fabricante niegue una reclamación futura.</p>
+        <p>En Alianza Motor, cada servicio queda registrado en el sistema oficial de Renault Colombia. Ese historial también es un activo al momento de vender tu vehículo.</p>
+        <div class="am-table-wrap">
+          <table class="am-table">
+            <thead>
+              <tr>
+                <th>Criterio</th>
+                <th>Taller Autorizado</th>
+                <th>Multimarca</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Garantía de fábrica protegida</td>
+                <td><span class="am-badge-yes">✓ SÍ</span></td>
+                <td><span class="am-badge-no">✗ NO</span></td>
+              </tr>
+              <tr>
+                <td>Registro en sistema oficial Renault</td>
+                <td><span class="am-badge-yes">✓ SÍ</span></td>
+                <td><span class="am-badge-no">✗ NO</span></td>
+              </tr>
+              <tr>
+                <td>Repuestos originales garantizados</td>
+                <td><span class="am-badge-yes">✓ SÍ</span></td>
+                <td><span class="am-badge-no">✗ NO</span></td>
+              </tr>
+              <tr>
+                <td>Incremento valor de reventa</td>
+                <td><span class="am-badge-yes">+8% a +15%</span></td>
+                <td><span class="am-badge-no">Incierto</span></td>
+              </tr>
+              <tr>
+                <td>Diagnóstico con equipo CLIP oficial</td>
+                <td><span class="am-badge-yes">✓ SÍ</span></td>
+                <td><span class="am-badge-no">✗ NO</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- RAZÓN 5 -->
+      <div class="am-reason am-fade">
+        <div class="am-reason__head">
+          <span class="am-reason__num">5</span>
+          <h2 class="am-reason__title">Actualizaciones de Software y Campañas de Servicio</h2>
+        </div>
+        <p>Los vehículos modernos no son solo mecánica: son computadoras sobre ruedas. Renault publica periódicamente actualizaciones de firmware para mejorar el rendimiento, corregir fallas detectadas en campo y actualizar mapas de navegación. Estas actualizaciones solo pueden aplicarse en talleres autorizados con el sistema CLIP.</p>
+        <p>Además, cuando Renault detecta un problema en un componente, lanza campañas de servicio (recalls técnicos) para corregirlo de forma gratuita. En un taller no autorizado, simplemente no sabrás si tu vehículo tiene alguna campaña pendiente. En Alianza Motor lo verificamos en cada visita.</p>
+        <div class="am-infobox">
+          <ul>
+            <li>Las campañas de servicio pueden involucrar sistemas críticos como airbags, frenos o dirección.</li>
+            <li>Ignorarlas no es una opción cuando se trata de la seguridad de quienes viajan contigo.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RAZÓN 6 -->
+      <div class="am-reason am-fade">
+        <div class="am-reason__head">
+          <span class="am-reason__num">6</span>
+          <h2 class="am-reason__title">Plan de Mantenimiento Optimizado Para tu Modelo Exacto</h2>
+        </div>
+        <p>No todos los Renault tienen el mismo plan de mantenimiento, y esto es algo que los talleres independientes frecuentemente ignoran. El motor 1.0 Turbo del Sandero tiene intervalos y especificaciones distintas al 2.0 del Koleos. Las versiones híbridas y eléctricas, como el Duster E-Tech, tienen protocolos completamente diferentes que requieren formación especializada en alta tensión.</p>
+        <p>En Alianza Motor seguimos el plan de mantenimiento exacto que Renault prescribe para cada modelo, motor y año: el aceite correcto (viscosidad, norma ACEA), los filtros adecuados, los intervalos de revisión precisos y las inspecciones de seguridad que corresponden.</p>
+        <div class="am-infobox">
+          <ul>
+            <li>Usar un aceite de especificación incorrecta puede invalidar la garantía del motor y acelerar el desgaste de componentes internos.</li>
+            <li>La precisión en los insumos no es un detalle menor: es fundamental para la vida útil del motor.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RAZÓN 7 -->
+      <div class="am-reason am-fade">
+        <div class="am-reason__head">
+          <span class="am-reason__num">7</span>
+          <h2 class="am-reason__title">El Mantenimiento Certificado Protege el Precio de Reventa de tu Renault</h2>
+        </div>
+        <p>Cuando llegue el momento de vender tu Renault — ya sea para cambiar de carro o simplemente porque tus necesidades cambiaron — el historial de mantenimiento será uno de los primeros factores que cualquier comprador serio va a evaluar. Y aquí es donde la diferencia entre un taller certificado y uno independiente se convierte en pesos concretos.</p>
+        <p>Un Renault con historial completo en la red oficial de talleres autorizados transmite un mensaje claro al comprador: este vehículo fue cuidado correctamente, con repuestos originales, técnicos certificados y bajo los estándares del fabricante. Eso reduce la incertidumbre del comprador y, en consecuencia, le da mayor disposición a pagar un precio más alto. Por el contrario, un vehículo sin historial documentado — o con servicios realizados en talleres no reconocidos por la marca — genera desconfianza y abre la puerta a negociaciones a la baja.</p>
+        <p>En Alianza Motor, cada servicio queda registrado en el sistema oficial de Renault Colombia. Eso significa que cuando presentes tu vehículo en el mercado de segunda mano, tendrás un respaldo verificable, trazable y reconocido por cualquier concesionario o comprador informado.</p>
+        <div class="am-infobox">
+          <ul>
+            <li>Según estimados del mercado automotriz colombiano, un Renault con historial completo en talleres autorizados puede alcanzar entre un 8% y un 15% más en su precio de reventa frente a uno sin historial documentado.</li>
+            <li>Cada mantenimiento que haces hoy es una inversión que recuperas el día que vendas.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </article>
+
+  <!-- FAQ -->
+  <section class="am-faq">
+    <div class="am-faq__inner">
+      <p class="am-faq__label">■ Preguntas Frecuentes</p>
+      <h2 class="am-faq__title">Lo que nuestros clientes<br>siempre preguntan</h2>
+
+      <div class="am-faq-item">
+        <button class="am-faq-q" aria-expanded="false">
+          ¿Es más caro el mantenimiento en un taller autorizado?
+          <span class="am-faq-icon">+</span>
+        </button>
+        <div class="am-faq-a" role="region">
+          <div class="am-faq-a-inner">La diferencia de precio es mucho menor de lo que se cree, y cuando se compara el costo total — incluyendo el riesgo de perder la garantía, los repuestos incorrectos o un diagnóstico errado — el taller autorizado siempre resulta más económico a mediano plazo. Además, en Alianza Motor ofrecemos planes de mantenimiento con precios transparentes.</div>
+        </div>
+      </div>
+
+      <div class="am-faq-item">
+        <button class="am-faq-q" aria-expanded="false">
+          ¿Qué pasa si llevo mi Renault a un taller no autorizado una sola vez?
+          <span class="am-faq-icon">+</span>
+        </button>
+        <div class="am-faq-a" role="region">
+          <div class="am-faq-a-inner">Esa única visita puede ser suficiente para que Renault Colombia niegue una reclamación de garantía futura, incluso si la falla no está directamente relacionada con ese servicio. La garantía de fábrica exige mantenimiento en red oficial con repuestos originales, sin excepciones.</div>
+        </div>
+      </div>
+
+      <div class="am-faq-item">
+        <button class="am-faq-q" aria-expanded="false">
+          ¿Pueden atender modelos eléctricos e híbridos como el Duster E-Tech?
+          <span class="am-faq-icon">+</span>
+        </button>
+        <div class="am-faq-a" role="region">
+          <div class="am-faq-a-inner">Sí. Nuestros técnicos están certificados para atender vehículos de alta tensión, incluyendo los modelos híbridos y eléctricos de Renault. Estos vehículos requieren protocolos de seguridad especiales y herramientas específicas que solo la red autorizada posee.</div>
+        </div>
+      </div>
+
+      <div class="am-faq-item">
+        <button class="am-faq-q" aria-expanded="false">
+          ¿Cómo sé si mi vehículo tiene una campaña de servicio (recall) pendiente?
+          <span class="am-faq-icon">+</span>
+        </button>
+        <div class="am-faq-a" role="region">
+          <div class="am-faq-a-inner">En cada visita a Alianza Motor verificamos automáticamente si tu vehículo tiene campañas de servicio pendientes en el sistema oficial de Renault Colombia. Si existe alguna, la ejecutamos de forma gratuita tal como lo estipula el fabricante.</div>
+        </div>
+      </div>
+
+      <div class="am-faq-item">
+        <button class="am-faq-q" aria-expanded="false">
+          ¿El historial de mantenimiento realmente afecta el precio de venta?
+          <span class="am-faq-icon">+</span>
+        </button>
+        <div class="am-faq-a" role="region">
+          <div class="am-faq-a-inner">Sí, de manera significativa. Un Renault con historial completo en red oficial puede incrementar su valor de reventa entre un 8% y un 15% frente a uno sin historial documentado, según estimados del mercado colombiano. El comprador paga por la tranquilidad de saber cómo fue atendido el vehículo.</div>
+        </div>
+      </div>
+
+      <div class="am-faq-item">
+        <button class="am-faq-q" aria-expanded="false">
+          ¿Cómo agendo una cita en Alianza Motor?
+          <span class="am-faq-icon">+</span>
+        </button>
+        <div class="am-faq-a" role="region">
+          <div class="am-faq-a-inner">La forma más rápida es escribirnos por WhatsApp al +57 317 644 1568. Nuestro equipo te confirma disponibilidad y te asigna un técnico certificado Renault para tu modelo. También puedes llegar directamente a nuestras instalaciones en Medellín.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="am-cta-final">
+    <div class="am-cta-final__inner">
+      <h2>Tu Renault merece el taller que fue diseñado para él</h2>
+      <p>Agenda hoy tu próximo servicio en Alianza Motor y recibe atención personalizada de nuestro equipo certificado Renault. Sin sorpresas, sin riesgos, con total respaldo institucional.</p>
+      <div class="am-cta-final__btns">
+        <a href="https://wa.me/573176441568?text=Hola%2C%20quiero%20agendar%20mi%20pr%C3%B3ximo%20servicio%20Renault" class="am-btn-negro" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Agendar por WhatsApp
+        </a>
+        <a href="#" class="am-btn-blanco">
+          Ver Servicios de Taller
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="am-footer">
+    <div class="am-footer__grid">
+      <div>
+        <div class="am-footer__brand">Alianza Motor</div>
+        <p class="am-footer__tagline">Taller Certificado Renault en Medellín. Técnicos formados por la marca, equipos oficiales y repuestos originales.</p>
+      </div>
+      <div class="am-footer__col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#">Mantenimiento Preventivo</a></li>
+          <li><a href="#">Diagnóstico CLIP</a></li>
+          <li><a href="#">Campañas de Servicio</a></li>
+          <li><a href="#">Vehículos Eléctricos</a></li>
+        </ul>
+      </div>
+      <div class="am-footer__col">
+        <h4>Información</h4>
+        <ul>
+          <li><a href="#">Blog Técnico</a></li>
+          <li><a href="#">Garantías</a></li>
+          <li><a href="#">Repuestos Originales</a></li>
+          <li><a href="#">Quiénes Somos</a></li>
+        </ul>
+      </div>
+      <div class="am-footer__col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/573176441568?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener">WhatsApp: +57 317 644 1568</a></li>
+          <li><a href="#">Medellín, Colombia</a></li>
+          <li><a href="#">Lun–Sáb · 8am – 6pm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="am-footer__copy">
+      <p>© 2025 Alianza Motor · Taller Certificado Renault · Medellín, Colombia</p>
+      <span>■ Red Oficial Renault Colombia</span>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a class="am-wa" href="https://wa.me/573176441568?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20taller" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+</div>
+
+<script>
+// Barra de progreso
+(function() {
+  var bar = document.getElementById('amProgress');
+  if (!bar) return;
+  window.addEventListener('scroll', function() {
+    var scrollTop = window.scrollY || document.documentElement.scrollTop;
+    var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    var pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+    bar.style.width = pct + '%';
+  }, { passive: true });
+})();
+
+// Intersection Observer — fade in
+(function() {
+  var targets = document.querySelectorAll('.am-fade, .am-stat, .am-reason');
+  if (!targets.length) return;
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('am-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  targets.forEach(function(el) { observer.observe(el); });
+})();
+
+// FAQ Acordeón
+(function() {
+  var items = document.querySelectorAll('.am-faq-item');
+  items.forEach(function(item) {
+    var btn = item.querySelector('.am-faq-q');
+    var panel = item.querySelector('.am-faq-a');
+    var icon = item.querySelector('.am-faq-icon');
+    if (!btn || !panel) return;
+    btn.addEventListener('click', function() {
+      var isOpen = item.classList.contains('am-open');
+      // Cerrar todos
+      items.forEach(function(i) {
+        i.classList.remove('am-open');
+        var p = i.querySelector('.am-faq-a');
+        var ic = i.querySelector('.am-faq-icon');
+        var b = i.querySelector('.am-faq-q');
+        if (p) p.style.maxHeight = null;
+        if (ic) ic.textContent = '+';
+        if (b) b.setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('am-open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        if (icon) icon.textContent = '−';
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+})();
+</script>
